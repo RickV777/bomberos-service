@@ -14,7 +14,7 @@ const ConfigSitio = require('../models/ConfigSitio');
 
 //const MONGODB_URI = process.env.MONGODB_URI || 'mongodb+srv://admin_bomberos:Bomberos2024*@cluster0.i9qyami.mongodb.net/bombero?retryWrites=true&w=majority&appName=Cluster0';
 
-const MONGODB_URI = process.env.MONGODB_URI;
+const MONGODB_URI = process.env.MONGODB_URI || 'mongodb+srv://admin_bomberos:Bomberos2024*@cluster0.i9qyami.mongodb.net/bombero?retryWrites=true&w=majority&tls=true';
 
 // ============ DATOS SEED ============
 
